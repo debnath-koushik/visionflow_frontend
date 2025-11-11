@@ -1,0 +1,158 @@
+@import "tailwindcss";
+
+
+
+
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #004953;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  font-weight: 500;
+  color: #646cff;
+  text-decoration: inherit;
+}
+a:hover {
+  color: #535bf2;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #004953 0%, #003d47 20%, #00323a 35%, #00272d 50%, #001c20 65%, #001115 80%, #000608 100%);
+  background-attachment: fixed;
+  position: relative;
+  overflow-x: hidden;
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: 
+    radial-gradient(ellipse 90% 60% at 15% 25%, rgba(255, 228, 225, 0.25) 0%, transparent 55%),
+    radial-gradient(ellipse 70% 50% at 85% 75%, rgba(255, 228, 225, 0.2) 0%, transparent 50%),
+    radial-gradient(ellipse 60% 70% at 50% 50%, rgba(255, 228, 225, 0.15) 0%, transparent 65%);
+  filter: blur(80px);
+  z-index: -1;
+  pointer-events: none;
+  animation: waveGlow 15s ease-in-out infinite;
+}
+
+body::after {
+  content: '';
+  position: fixed;
+  top: -50%;
+  left: -10%;
+  width: 120%;
+  height: 200%;
+  background: 
+    repeating-linear-gradient(
+      45deg,
+      transparent,
+      transparent 2px,
+      rgba(255, 228, 225, 0.05) 2px,
+      rgba(255, 228, 225, 0.05) 4px
+    ),
+    repeating-linear-gradient(
+      -45deg,
+      transparent,
+      transparent 3px,
+      rgba(255, 228, 225, 0.04) 3px,
+      rgba(255, 228, 225, 0.04) 6px
+    );
+  filter: blur(50px);
+  z-index: -1;
+  pointer-events: none;
+  animation: waveMotion 25s ease-in-out infinite;
+}
+
+@keyframes waveGlow {
+  0%, 100% {
+    transform: translate(0, 0) scale(1);
+    opacity: 0.8;
+  }
+  25% {
+    transform: translate(30px, -20px) scale(1.05);
+    opacity: 1;
+  }
+  50% {
+    transform: translate(-20px, 40px) scale(0.95);
+    opacity: 0.9;
+  }
+  75% {
+    transform: translate(20px, -30px) scale(1.02);
+    opacity: 0.95;
+  }
+}
+
+@keyframes waveMotion {
+  0% {
+    transform: translate(0, 0) rotate(0deg) scale(1);
+    opacity: 0.7;
+  }
+  33% {
+    transform: translate(40px, -50px) rotate(3deg) scale(1.1);
+    opacity: 0.9;
+  }
+  66% {
+    transform: translate(-30px, 60px) rotate(-2deg) scale(0.9);
+    opacity: 0.8;
+  }
+  100% {
+    transform: translate(0, 0) rotate(0deg) scale(1);
+    opacity: 0.7;
+  }
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #004953;
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+button:hover {
+  border-color: #FFE4E1;
+}
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+  a:hover {
+    color: #747bff;
+  }
+  button {
+    background-color: #f9f9f9;
+  }
+}
