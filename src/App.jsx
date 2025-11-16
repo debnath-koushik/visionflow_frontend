@@ -1,4 +1,4 @@
-import CVATHelper from './components/Homepage/CVATHelper'
+import CVATHelper from './components/Homepage/home'
 import './App.css'
 
 function App() {
