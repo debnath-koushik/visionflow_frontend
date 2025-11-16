@@ -1,18 +1,27 @@
+/* App Container */
+.app {
+  min-height: 100vh;
+  width: 100%;
+  position: relative;
+  overflow-x: hidden;
+  overflow-y: visible;
+}
+
 /* Back Button */
 .back-button {
-  position: absolute;
+  position: fixed;
   top: 2rem;
   left: 2rem;
   padding: 0.75rem 1.5rem;
   background-color: rgba(255, 228, 225, 0.2);
   border: 1px solid rgba(255, 228, 225, 0.4);
   border-radius: 8px;
-  color: #004953;
+  color: #FFFFFF !important;
   cursor: pointer;
   font-size: 1rem;
   font-weight: 600;
   transition: all 0.3s ease;
-  z-index: 100;
+  z-index: 1000;
 }
 
 .back-button:hover {
@@ -24,22 +33,26 @@
 .content-container {
   min-height: 100vh;
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   justify-content: center;
-  padding: 2rem;
+  padding: 5rem 2rem 2rem;
   flex-direction: column;
+  width: 100%;
+  box-sizing: border-box;
 }
 
 /* Form Wrapper */
 .form-wrapper {
   width: 100%;
   max-width: 600px;
+  margin: 0 auto;
   background: rgba(255, 228, 225, 0.1);
   backdrop-filter: blur(10px);
   border-radius: 16px;
   border: 1px solid rgba(255, 228, 225, 0.3);
   padding: 2.5rem;
   box-shadow: 0 8px 32px rgba(0, 73, 83, 0.3);
+  box-sizing: border-box;
 }
 
 /* Heading */
@@ -90,10 +103,35 @@
   background-color: rgba(255, 228, 225, 0.2);
   border: 2px solid rgba(255, 228, 225, 0.4);
   border-radius: 8px;
-  color: #004953;
+  color: #FFFFFF !important;
   font-size: 0.9rem;
   cursor: pointer;
   transition: all 0.3s ease;
+}
+
+.file-input::placeholder {
+  color: #FFFFFF !important;
+  opacity: 1;
+}
+
+.file-input::-webkit-input-placeholder {
+  color: #FFFFFF !important;
+  opacity: 1;
+}
+
+.file-input::-moz-placeholder {
+  color: #FFFFFF !important;
+  opacity: 1;
+}
+
+.file-input:-ms-input-placeholder {
+  color: #FFFFFF !important;
+  opacity: 1;
+}
+
+.file-input:-moz-placeholder {
+  color: #FFFFFF !important;
+  opacity: 1;
 }
 
 .file-input:hover {
@@ -188,6 +226,9 @@
   padding: 1.5rem;
   border-radius: 12px;
   animation: fadeIn 0.3s ease-in;
+  width: 100%;
+  box-sizing: border-box;
+  color: #FFFFFF !important;
 }
 
 @keyframes fadeIn {
@@ -205,7 +246,7 @@
 .loading-message {
   background-color: rgba(255, 228, 225, 0.15);
   border: 1px solid rgba(255, 228, 225, 0.3);
-  color: #004953;
+  color: #FFFFFF !important;
   text-align: center;
   padding: 1.5rem;
   border-radius: 8px;
@@ -214,6 +255,7 @@
 .loading-message p {
   margin: 0.5rem 0;
   font-size: 1rem;
+  color: #FFFFFF !important;
 }
 
 .loading-message p:first-child {
@@ -250,7 +292,7 @@
 .success-message {
   background-color: rgba(255, 228, 225, 0.2);
   border: 1px solid rgba(255, 228, 225, 0.4);
-  color: #004953;
+  color: #FFFFFF !important;
   padding: 1.5rem;
   border-radius: 8px;
   text-align: center;
@@ -259,11 +301,12 @@
 .success-message p {
   margin: 0.75rem 0;
   font-size: 1rem;
+  color: #FFFFFF !important;
 }
 
 .success-message p:first-child {
   margin-top: 0;
-  color: #004953;
+  color: #FFFFFF !important;
   font-size: 1.1rem;
   font-weight: 700;
 }
@@ -284,13 +327,13 @@
 .summary-info p {
   margin: 0.5rem 0;
   font-size: 0.95rem;
-  color: #004953;
+  color: #FFFFFF !important;
 }
 
 .summary-info p:first-child {
   margin-top: 0;
   font-weight: 600;
-  color: #004953;
+  color: #FFFFFF !important;
 }
 
 .summary-info p:last-child {
@@ -333,6 +376,10 @@
     font-size: 0.9rem;
   }
 
+  .content-container {
+    padding: 4.5rem 1.5rem 2rem;
+  }
+
   .page-title {
     font-size: 1.75rem;
   }
@@ -352,7 +399,7 @@
   }
 
   .content-container {
-    padding: 1.5rem;
+    padding: 4rem 1.5rem 2rem;
   }
 
   .page-title {
@@ -392,7 +439,7 @@
   }
 
   .content-container {
-    padding: 1rem;
+    padding: 3.5rem 1rem 2rem;
   }
 
   .page-title {
